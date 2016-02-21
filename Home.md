@@ -7,3 +7,14 @@ The Cypher language is very easy to learn, and quite intuitive. It would be real
 ## Status of the project
 
 I started work on this in Feb. 2016. As of now (also Feb. 2016), the project is still very young. It will parse `MATCH... RETURN` queries that require directed edges, classes for the vertices, and attributes of the vertices as well. The search method is brute-force and slow. My immediate aim is to get a basic, but perhaps inefficient, version of this working for a subset of the Cypher language. Then I will incrementally add more features of Cypher and make the code more efficient (using techniques from SEM-style finite model finders).
+
+## Roadmap
+
+This is the rough and approximate order of features I'm planning on implementing:
+
+1. Parsing of (a subset of) Cypher queries into AST-like objects. Priority is on queries that `MATCH` and `RETURN` (using attributes, labeled edges, and directed edges), followed closely by simple `CREATE` queries.
+1. Naive, brute-force search algorithm for `MATCH` queries (and later, for `MERGE` as well).
+1. NetworkX class that inherits from `CypherParserBaseClass`, enabling Cypher queries within NetworkX.
+1. Documentation, especially "How-To" recipes.
+1. Unit tests after I settle on the right organization of the classes.
+1. Incremental addition of the rest of Cypher.

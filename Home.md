@@ -1,4 +1,4 @@
-# Welcome to python_cypher
+# Cypher Graph Queries for Python
 
 Cypher is the graph query language used by Neo4J. It has aspects that are modeled after SQL, but its syntax is designed specifically for graphs. There is apparently an effort to make the language open source (http://opencypher.org), but currently (2/2016), there hasn't been much progress.
 

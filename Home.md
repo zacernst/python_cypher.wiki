@@ -8,19 +8,7 @@ Part of the success of Neo4J has to be due to its query language, which is calle
 
 I started work on this in Feb. 2016. As of now (also Feb. 2016), the project is still very young. It will parse `MATCH... RETURN` queries that require directed edges, classes for the vertices, and attributes of the vertices as well. The search method is brute-force and slow. My immediate aim is to get a basic, but perhaps inefficient, version of this working for a subset of the Cypher language. Then I will incrementally add more features of Cypher and make the code more efficient (using techniques from SEM-style finite model finders).
 
-## Current status
-
-This is a list of things that exist now:
-
-1. Lex-ing of basic tokens, reserved words, variables, names, arrows, etc.
-1. Yacc-ing of two types of queries (`MATCH... RETURN` and `CREATE... RETURN`).
-1. Queries for nodes with or without directed edges connecting them, returning node names or attributes.
-1. Creation of nodes and/or directed edges, with or without class names.
-1. Continuous integration with Travis CI; builds triggered by commits and pull requests. Status of builds is displayed on the project's README.md page.
-1. Beginning of unit tests.
-1. Package build using `distutils`; pip-installable locally with `pip install .`.
-
-## Roadmap
+## Current status and roadmap
 
 This is the rough and approximate order of features I'm planning on implementing:
 

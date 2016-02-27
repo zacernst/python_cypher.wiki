@@ -24,6 +24,25 @@ This is a list of things that exist now:
 
 This is the rough and approximate order of features I'm planning on implementing:
 
+| Feature        | Status           |
+| :------------ |-------------:|
+| Tokenization of basic types | Implemented |
+| Parse  `MATCH... RETURN...` | Implemented |
+| Parse `CREATE... RETURN...` | Implemented |
+| Base class for parser | Functional |
+| NetworkX subclass | Functional |
+| Brute-force searching algorithm | Implemented |
+| Sphinx class and method documentation | Started |
+| Unit tests | Started |
+| Parse `MATCH... WHERE... RETURN...` | Started |
+| How-to recipes | Not started |
+| Labeled edges | Implemented |
+| Nested JSON documents in nodes | Implemented |
+| Continuous integration system | Implemented |
+| Parse `MERGE...` queries | Not started |
+| Keypaths of JSON documents in `RETURN` statements | Implemented |
+| Keypaths of JSON documents in `WHERE` statements | Started |
+
 1. Parsing of (a subset of) Cypher queries into AST-like objects. Priority is on queries that `MATCH` and `RETURN` (using attributes, labeled edges, and directed edges), followed closely by simple `CREATE` queries.
 1. Naive, brute-force search algorithm for `MATCH` queries (and later, for `MERGE` as well).
 1. NetworkX class that inherits from `CypherParserBaseClass`, enabling Cypher queries within NetworkX.

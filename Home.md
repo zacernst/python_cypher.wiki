@@ -16,6 +16,9 @@ This is a list of things that exist now:
 1. Yacc-ing of two types of queries (`MATCH... RETURN` and `CREATE... RETURN`).
 1. Queries for nodes with or without directed edges connecting them, returning node names or attributes.
 1. Creation of nodes and/or directed edges, with or without class names.
+1. Continuous integration with Travis CI; builds triggered by commits and pull requests. Status of builds is displayed on the project's README.md page.
+1. Beginning of unit tests.
+1. Package build using `distutils`; pip-installable locally with `pip install .`.
 
 ## Roadmap
 

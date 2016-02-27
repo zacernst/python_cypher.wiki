@@ -42,10 +42,3 @@ This is the rough and approximate order of features I'm planning on implementing
 | Parse `MERGE...` queries | Not started |
 | Keypaths of JSON documents in `RETURN` statements | Implemented |
 | Keypaths of JSON documents in `WHERE` statements | Started |
-
-1. Parsing of (a subset of) Cypher queries into AST-like objects. Priority is on queries that `MATCH` and `RETURN` (using attributes, labeled edges, and directed edges), followed closely by simple `CREATE` queries.
-1. Naive, brute-force search algorithm for `MATCH` queries (and later, for `MERGE` as well).
-1. NetworkX class that inherits from `CypherParserBaseClass`, enabling Cypher queries within NetworkX.
-1. Documentation, especially "How-To" recipes.
-1. Unit tests after I settle on the right organization of the classes.
-1. Incremental addition of the rest of Cypher.

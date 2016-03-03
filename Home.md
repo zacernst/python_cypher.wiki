@@ -30,3 +30,4 @@ This is the rough and approximate order of features I'm planning on implementing
 | Parse `MERGE...` queries | Not started |
 | Keypaths of JSON documents in `RETURN` statements | Implemented |
 | Keypaths of JSON documents in `WHERE` statements | Started |
+| Nested booleans in `WHERE` clauses | Started |

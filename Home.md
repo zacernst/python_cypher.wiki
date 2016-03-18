@@ -1,12 +1,20 @@
 # Cypher Graph Queries for Python
 
-Cypher is the graph query language used by Neo4J. It has aspects that are modeled after SQL, but its syntax is designed specifically for graphs. There is apparently an effort to make the language open source (http://opencypher.org), but to the best of my knowledge, there hasn't been much movement on it lately (2/2016).
+Cypher is the graph query language used by Neo4J. It has aspects that are modeled after SQL, but its syntax is designed specifically for graphs. There is apparently an effort to make the language open source (http://opencypher.org), but to the best of my knowledge, there hasn't been much movement on it lately (3/2016).
 
-Part of the success of Neo4J has to be due to its query language, which is called "Cypher". This language is very easy to learn, and quite intuitive. It would be really nice to able to use it to query arbitrary graph-like structures. That's what this project is all about. It provides a base class `CypherParserBaseClass`, which does all the work of parsing a Cypher query from a string into an AST-like object. It also extracts a list of all the conditions that have to be met for the query. If you want to use Cypher to search (e.g.) NetworkX graphs, then you define a class that contains a small number of simple methods that tell the parser how to do things like discover the class of a node, or check if an edge exists. The class you define will inherit `CypherParserBaseClass`, and therefore it will get all the necessary methods for searching the graph, modifying nodes, and so on. An example is provided which does this for NetworkX.
+Part of the success of Neo4J is due to its excellent query language, "Cypher". This language is very easy to learn, and quite intuitive. It would be really nice to able to use it to query arbitrary graph-like structures. That's what this project is all about. I'm aiming to create a library that allows you to use Cypher queries against other graph structures, especially in-memory structures like NetworkX.
+
+## Design strategy
+
+In short, the strategy for this project is to create a base class `CypherParserBaseClass` that does the heavy lifting of parsing and executing Cypher queries. That class will be inherited by a child class which contains methods for doing very simple operations on graphs. For example, checking whether a node exists, or returning the edges connecting two nodes. Only the methods in the child class need to be customized for a specific graph implementation (e.g. NetworkX). All of the routines that execute queries call those methods to actually interface with the graph.
+
+For now, I'm focusing on NetworkX as the graph implementation because it is widely used, and it's pretty straightforward to use. Accordingly, this code has a `CypherToNetworkx` class that inherits from `CypherParserBaseClass`. When it is instantiated, you can pass Cypher queries (as strings), and it will execute those queries, modifying the graph and/or returning matches as appropriate.
 
 ## Status of the project
 
-I started work on this in Feb. 2016. As of now (also Feb. 2016), the project is still very young. It will parse `MATCH... RETURN` queries that require directed edges, classes for the vertices, and attributes of the vertices as well. The search method is brute-force and slow. My immediate aim is to get a basic, but perhaps inefficient, version of this working for a subset of the Cypher language. Then I will incrementally add more features of Cypher and make the code more efficient (using techniques from SEM-style finite model finders).
+I started work on this in Feb. 2016. As of now (March 2016), the project is still very young. It will parse `MATCH... RETURN` queries that require directed edges, classes for the vertices, and attributes of the vertices as well. It will also execute `CREATE... RETURN` queries, creating nodes and edges, either of which may have labels or documents (elements of these graphs can have arbitrary JSON-like documents as attributes). It can return nodes or attributes of nodes, as specified in the query.
+
+The search method is brute-force and slow. My immediate aim is to get a basic, but inefficient, version of this working for a subset of the Cypher language. Then I will incrementally add more features of Cypher and make the code more efficient (using techniques from SEM-style finite model finders).
 
 ## Current status and roadmap
 

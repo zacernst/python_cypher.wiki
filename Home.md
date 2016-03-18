@@ -18,24 +18,24 @@ The search method is brute-force and slow. My immediate aim is to get a basic, b
 
 ## Current status and roadmap
 
-This is the rough and approximate order of features I'm planning on implementing:
+This is the rough and approximate order of features I'm planning on implementing. Note that "Implemented" means "I have a basic, working version of this".
 
 | Feature        | Status           |
 | :------------ |-------------:|
 | Tokenization of basic types | Implemented |
 | Parse  `MATCH... RETURN...` | Implemented |
 | Parse `CREATE... RETURN...` | Implemented |
-| Base class for parser | Functional |
-| NetworkX subclass | Functional |
+| Base class for parser | Implemented |
+| NetworkX subclass | Implemented |
 | Brute-force searching algorithm | Implemented |
 | Sphinx class and method documentation | Started |
 | Unit tests | Started |
-| Parse `MATCH... WHERE... RETURN...` | Started |
+| Parse `MATCH... WHERE... RETURN...` | Implemented |
 | How-to recipes | Not started |
 | Labeled edges | Implemented |
 | Nested JSON documents in nodes | Implemented |
 | Continuous integration system | Implemented |
 | Parse `MERGE...` queries | Not started |
 | Keypaths of JSON documents in `RETURN` statements | Implemented |
-| Keypaths of JSON documents in `WHERE` statements | Started |
-| Nested booleans in `WHERE` clauses | Started |
+| Keypaths of JSON documents in `WHERE` statements | Implemented |
+| Nested booleans in `WHERE` clauses | Implemented |

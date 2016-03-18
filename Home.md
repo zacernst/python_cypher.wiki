@@ -2,7 +2,7 @@
 
 Cypher is the graph query language used by Neo4J. It has aspects that are modeled after SQL, but its syntax is designed specifically for graphs. There is apparently an effort to make the language open source (http://opencypher.org), but to the best of my knowledge, there hasn't been much movement on it lately (3/2016).
 
-Part of the success of Neo4J is due to its excellent query language, "Cypher". This language is very easy to learn, and quite intuitive. It would be really nice to able to use it to query arbitrary graph-like structures. That's what this project is all about. I'm aiming to create a library that allows you to use Cypher queries against other graph structures, especially in-memory structures like NetworkX.
+Part of the success of Neo4J is due to its excellent query language, "Cypher". This language is very easy to learn, and quite intuitive. It would be really if we could use it to query arbitrary graph-like structures outside of the Neo4J framework. That's what this project is all about. I'm aiming to create a library that allows you to use Cypher queries against other graph structures, especially in-memory structures like NetworkX.
 
 ## Design strategy
 
